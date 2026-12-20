@@ -1,0 +1,32 @@
+# 任梦洁的个人主页 · Mengjie Ren
+
+> AI Agent & WAM · Applied Mathematics · 西安交通大学
+
+在线访问：**https://renmengjie99-cell.github.io/**
+
+## 内容
+
+- 个人简介与动态（News）
+- 研究方向（Research）
+- 项目作品（Projects）：财富多智能体系统、芯片验证 Copilot、AI 私厨、数学建模、花卉图像分类
+- 教育背景、获奖荣誉、实践经历与技能
+- 联系方式
+
+## 本地预览
+
+纯静态站点，无需构建。直接打开 `index.html`，或运行：
+
+```bash
+python -m http.server 8787 --bind 127.0.0.1
+```
+
+然后访问 http://127.0.0.1:8787/ 。
+
+## 目录结构
+
+```
+index.html            页面内容
+assets/css/style.css  紫色主题样式与响应式布局
+assets/js/main.js     导航、滚动动效、项目筛选、复制邮箱
+assets/img/           头像、项目缩略图、favicon
+```

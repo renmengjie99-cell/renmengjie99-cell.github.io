@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>任梦洁 · Mengjie Ren | AI Agent &amp; WAM</title>
+  <meta name="description" content="任梦洁（Mengjie Ren）个人主页：西安交通大学应用数学研究生，研究方向 AI Agent 与 WAM，关注多智能体系统、流匹配与具身智能。">
+  <meta property="og:title" content="任梦洁 · Mengjie Ren | AI Agent & WAM">
+  <meta property="og:description" content="西安交通大学应用数学研究生 · AI Agent & WAM 研究方向 · 项目与学习笔记">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="#about" aria-label="回到首页">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#a855f7"/>
+              <stop offset="100%" stop-color="#6d28d9"/>
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="16" fill="url(#brandGrad)"/>
+          <path d="M32 12 C 33.5 24, 36 26.5, 48 28 C 36 29.5, 33.5 32, 32 44 C 30.5 32, 28 29.5, 16 28 C 28 26.5, 30.5 24, 32 12 Z" fill="#ffffff"/>
+          <circle cx="45" cy="45" r="4" fill="#e9d5ff"/>
+        </svg>
+        <span>MENGJIE REN</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="#about" class="active">About</a>
+        <a href="#news">News</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#awards">Awards</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+      <div class="avatar-stage">
+        <span class="blob blob-a" aria-hidden="true"></span>
+        <span class="blob blob-b" aria-hidden="true"></span>
+        <svg class="spark spark-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5c.8 5.4 2.6 7.2 8 8-5.4.8-7.2 2.6-8 8-.8-5.4-2.6-7.2-8-8 5.4-.8 7.2-2.6 8-8Z" fill="currentColor"/></svg>
+        <svg class="spark spark-2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5c.8 5.4 2.6 7.2 8 8-5.4.8-7.2 2.6-8 8-.8-5.4-2.6-7.2-8-8 5.4-.8 7.2-2.6 8-8Z" fill="currentColor"/></svg>
+        <svg class="spark spark-3" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <div class="avatar-frame">
+          <img src="assets/img/avatar.jpg" alt="任梦洁头像" width="432" height="604">
+        </div>
+      </div>
+
+      <h1 class="name">任梦洁</h1>
+      <p class="latin-name">MENGJIE REN</p>
+      <p class="role">西安交通大学 · 应用数学研究生</p>
+
+      <ul class="role-list">
+        <li><span class="emoji">🔮</span> AI Agent &amp; WAM 研究方向</li>
+        <li><span class="emoji">🧮</span> Applied Mathematics · 数学建模</li>
+        <li><span class="emoji">💻</span> PyTorch &amp; LangChain Builder</li>
+        <li><span class="emoji">🤖</span> 具身 WAM 实习研究员</li>
+      </ul>
+
+      <div class="socials" aria-label="联系方式">
+        <a href="mailto:15991359402@163.com" aria-label="发送邮件" title="Email">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+        </a>
+        <a href="https://github.com/renmengjie99-cell" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-1.9c-3.12.68-3.78-1.5-3.78-1.5-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.49-.29-5.11-1.25-5.11-5.55 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.09 1.15a10.7 10.7 0 0 1 5.62 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.31-2.63 5.25-5.13 5.53.4.35.76 1.03.76 2.09v3.1c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+        </a>
+        <a href="#projects" aria-label="项目与笔记" title="Projects &amp; Notes">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M8 7h8M8 11h6"/></svg>
+        </a>
+      </div>
+      <p class="updated">Last Updated: 2026/12/20</p>
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <div class="content">
+
+      <!-- ABOUT -->
+      <section id="about" class="section hero reveal">
+        <p>
+          你好，我是<strong class="hl">任梦洁</strong>（Mengjie Ren），<strong class="hl">西安交通大学</strong>应用数学研究生，研究方向为
+          <strong class="hl">AI Agent</strong> 与 <strong class="hl">WAM</strong>。本科毕业于
+          <strong class="hl">西北农林科技大学</strong>信息与计算科学专业，综合排名 <strong class="hl">2/63</strong>，
+          GPA <strong class="hl">3.65/4.00</strong>。
+        </p>
+        <p>
+          我关注 <strong class="hl">大语言模型驱动的多智能体系统</strong>、<strong class="hl">工具调用与工作流编排</strong>，
+          以及 <strong class="hl">流匹配 / 扩散模型</strong>在具身智能中的应用。已研读流匹配与 Agent 的代表性文献，
+          掌握前向加噪、反向去噪与概率流 ODE 等基本原理；具备 Python、PyTorch 工程能力与扎实的数学建模基础，
+          习惯用实验指标与对照分析验证想法。
+        </p>
+        <div class="callout">
+          <svg class="pin" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M15.8 3.2 20.8 8.2 18.6 10.4 17.7 9.5 14.4 12.8 14.9 16.2 13.4 17.7 10.1 14.4 5.5 19 5 18.5 9.6 13.9 6.3 10.6 7.8 9.1 11.2 9.6 14.5 6.3 13.6 5.4Z" fill="currentColor"/>
+          </svg>
+          <p>欢迎交流与合作：AI Agent、多智能体系统、具身智能 / WAM 等方向的科研讨论与实习机会，随时联系我 :)</p>
+        </div>
+      </section>
+
+      <!-- NEWS -->
+      <section id="news" class="section reveal">
+        <div class="section-head">
+          <h2>News</h2><span class="cn">最新动态</span>
+        </div>
+        <div class="news-box">
+          <div class="news-item">
+            <span class="news-date">2026.12</span>
+            <p class="news-text">开源 <strong>LangChain 财富多智能体系统</strong>、<strong>芯片验证 Copilot</strong>、<strong>AI 私厨</strong> 等 Agent 项目，并整理发布 Agent 与 PyTorch 学习笔记。</p>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2026.10</span>
+            <p class="news-text">完成 <strong>花卉图像分类（102 类）</strong> PyTorch 迁移学习项目：两阶段微调将验证集准确率从 67.73% 提升到 76.65%。</p>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2026.09</span>
+            <p class="news-text">进入 <strong>西安交通大学</strong> 攻读应用数学研究生，研究方向为 <strong>AI Agent 与 WAM</strong>。</p>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2026.08</span>
+            <p class="news-text">参与 <strong>研究生金融科技创新大赛</strong> 财富管理 Agent 项目，构建目标测算、风险预算与合规校验流程。</p>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2026.06</span>
+            <p class="news-text">本科毕业于 <strong>西北农林科技大学</strong> 信息与计算科学专业（综合排名 2/63，GPA 3.65/4.00）。</p>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2025.04</span>
+            <p class="news-text">省级创新训练项目结题：Brunn–Minkowski 不等式等号条件；相关成果以第四作者发表于 SCI 期刊。</p>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2024.09</span>
+            <p class="news-text">获 <strong>全国大学生数学建模竞赛国家二等奖</strong>（农作物种植策略优化模型）。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESEARCH -->
+      <section id="research" class="section reveal">
+        <div class="section-head">
+          <h2>Research</h2><span class="cn">研究与兴趣</span>
+        </div>
+        <div class="tag-row" aria-label="研究兴趣">
+          <span class="tag">AI Agents</span>
+          <span class="tag">Multi-Agent Systems</span>
+          <span class="tag">Tool Calling</span>
+          <span class="tag">Flow Matching</span>
+          <span class="tag">Diffusion Models</span>
+          <span class="tag">Embodied WAM</span>
+          <span class="tag">Numerical PDE</span>
+          <span class="tag">Mathematical Modeling</span>
+        </div>
+        <div class="research-list">
+          <article class="card research-card">
+            <div class="card-top">
+              <span class="pill-soft">省级创新训练项目 · 负责人</span>
+              <span class="date-range">2023.12 – 2025.04</span>
+            </div>
+            <h3>凸域上泛函的 Brunn–Minkowski 不等式的等号条件</h3>
+            <p>
+              研究完全非齐次椭圆算子的主特征值的 Brunn–Minkowski 不等式等号条件；利用相对非对称性、支撑函数与
+              p-均值等工具，完成多重幂凹函数 Borell–Brascamp–Lieb 不等式的稳定性证明。
+            </p>
+            <div class="card-foot">
+              <span class="foot-label">成果</span>
+              <span>第四作者发表 SCI 论文《Stability of the Borell–Brascamp–Lieb Inequality for Multiple Power Concave Functions》</span>
+            </div>
+          </article>
+          <article class="card research-card">
+            <div class="card-top">
+              <span class="pill-soft">校级创新训练项目 · 成员</span>
+              <span class="date-range">2022.12 – 2024.04</span>
+            </div>
+            <h3>空间分数阶 Black–Scholes 方程的时空谱方法</h3>
+            <p>
+              在 Black–Scholes 欧式期权模型中引入空间分数阶导数，弱化模型适用条件并讨论解的存在唯一性；构造高阶数值格式，
+              完成收敛性与稳定性分析，并使用时空谱方法进行数值实验与误差分析。
+            </p>
+            <div class="card-foot">
+              <span class="foot-label">关键词</span>
+              <span>分数阶微积分 · 谱方法 · 数值分析 · 金融建模</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section reveal">
+        <div class="section-head with-filter">
+          <div class="head-title"><h2>Projects</h2><span class="cn">项目与作品</span></div>
+          <div class="filters" role="tablist" aria-label="项目分类">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="agent" role="tab" aria-selected="false">Agent</button>
+            <button class="filter-btn" data-filter="modeling" role="tab" aria-selected="false">Modeling</button>
+            <button class="filter-btn" data-filter="vision" role="tab" aria-selected="false">Vision</button>
+          </div>
+        </div>
+
+        <div class="project-list" id="projectList">
+          <!-- Wealth Agent -->
+          <article class="project-card" data-cat="agent">
+            <div class="project-thumb">
+              <img src="assets/img/proj-wealth.jpg" alt="LangChain 财富多智能体系统界面截图" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-venue">Open Source · Multi-Agent</span>
+                <span class="project-date">2026.08 · 2026.12 开源</span>
+              </div>
+              <h3>LangChain 财富多智能体系统</h3>
+              <p class="project-desc">
+                基于 LangChain 1.x + LangGraph 的多智能体财富管理原型：槽位抽取、客户画像、目标量化、资产配置、产品筛选、合规审查与动态陪伴 Agent 协作；
+                采用确定性路由、Pydantic 契约、三层合规硬门、HITL 人工审批与 SQLite 记忆，79 项离线测试全通过。
+              </p>
+              <div class="tag-list">
+                <span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">Multi-Agent</span>
+                <span class="tag">FastAPI</span><span class="tag">HITL</span><span class="tag">SQLite</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/renmengjie99-cell/wealth-multiagent" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+                <a href="https://renmengjie99-cell.github.io/wealth-multiagent/" target="_blank" rel="noopener">Demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Chip Copilot -->
+          <article class="project-card" data-cat="agent">
+            <div class="project-thumb">
+              <img src="assets/img/proj-chip.jpg" alt="芯片验证 Copilot 报告界面截图" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-venue">Open Source · Agent</span>
+                <span class="project-date">2026.12</span>
+              </div>
+              <h3>芯片验证 Copilot</h3>
+              <p class="project-desc">
+                UVM 仿真日志根因分析 Copilot：日志解析 → TF-IDF 检索 Top-3 历史案例 → DeepSeek 结构化根因报告 → LangGraph interrupt 人工审批 → 批准建单 / 拒绝不建单；
+                支持 SqliteSaver 中断恢复、MCP 与 Claude Code Skill，合成日志评测 10/10、22 项测试通过。
+              </p>
+              <div class="tag-list">
+                <span class="tag">LangGraph</span><span class="tag">HITL</span><span class="tag">RAG</span>
+                <span class="tag">DeepSeek</span><span class="tag">MCP</span><span class="tag">FastAPI</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/renmengjie99-cell/chip-verification-copilot" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+                <a href="https://renmengjie99-cell.github.io/chip-verification-copilot/" target="_blank" rel="noopener">Demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- AI Chef -->
+          <article class="project-card" data-cat="agent">
+            <div class="project-thumb">
+              <img src="assets/img/proj-chef.jpg" alt="AI 私厨美食杂志风界面截图" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-venue">Open Source · Multimodal Agent</span>
+                <span class="project-date">2026.12</span>
+              </div>
+              <h3>AI 私厨 · 多模态食谱推荐 Agent</h3>
+              <p class="project-desc">
+                上传冰箱 / 食材照片或输入食材清单，多模态模型识别食材，联网检索食谱并按营养与难度评分，流式输出带参考图的推荐报告；
+                支持多轮会话记忆、本地图片 base64 入模与按 IP 限流，22 项测试通过。
+              </p>
+              <div class="tag-list">
+                <span class="tag">LangChain</span><span class="tag">Qwen3.5-Plus</span><span class="tag">多模态</span>
+                <span class="tag">FastAPI</span><span class="tag">Next.js</span><span class="tag">SSE</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/renmengjie99-cell/ai-personal-chef" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+                <a href="https://renmengjie99-cell.github.io/ai-personal-chef/" target="_blank" rel="noopener">Demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Modeling -->
+          <article class="project-card" data-cat="modeling">
+            <div class="project-thumb">
+              <img src="assets/img/proj-modeling.svg" alt="农作物种植策略优化模型示意图" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-venue">Competition · National Second Prize</span>
+                <span class="project-date">2024.09</span>
+              </div>
+              <h3>农作物种植策略优化模型</h3>
+              <p class="project-desc">
+                针对 54 块耕地、41 种作物、2 个种植季的 2024–2030 年种植规划问题，构建“整数规划–情景鲁棒优化–相关性约束”三层递进模型。
+                基准情形 7 年总利润 3872.04 万元，鲁棒方案 3051.66 万元，综合优化后提升至 3419.56 万元（+12.1%）；经 250–750 场景灵敏度分析与 t 检验验证稳健性。
+              </p>
+              <div class="tag-list">
+                <span class="tag">MILP</span><span class="tag">遗传算法</span><span class="tag">蒙特卡洛</span>
+                <span class="tag">鲁棒优化</span><span class="tag">多元回归</span>
+              </div>
+              <div class="project-links">
+                <span class="link-note">全国大学生数学建模竞赛 · 国家二等奖</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Flower classification -->
+          <article class="project-card" data-cat="vision">
+            <div class="project-thumb">
+              <img src="assets/img/proj-flower.svg" alt="花卉图像分类项目示意图" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-venue">Course Project · Vision</span>
+                <span class="project-date">2026.10</span>
+              </div>
+              <h3>花卉图像分类（102 类）</h3>
+              <p class="project-desc">
+                基于 ImageNet 预训练 ResNet-18 的两阶段迁移学习（训练 / 验证 6552 / 818）：先冻结主干训练分类头，再解冻全模型微调；
+                验证集准确率由 67.73% 提升至 76.65%，并修复 StepLR 重复 step 与 ImageFolder 标签映射问题。
+              </p>
+              <div class="tag-list">
+                <span class="tag">PyTorch</span><span class="tag">ResNet-18</span><span class="tag">迁移学习</span>
+                <span class="tag">CNN</span><span class="tag">ImageFolder</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/renmengjie99-cell/pytorch-deep-learning-notes" target="_blank" rel="noopener">配套学习笔记 <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Notes -->
+        <div class="notes-strip">
+          <div class="subhead">Open-source Notes <span>学习笔记</span></div>
+          <div class="notes-grid">
+            <a class="note-card" href="https://github.com/renmengjie99-cell/agent-learning-notes" target="_blank" rel="noopener">
+              <span class="note-icon">A</span>
+              <span class="note-body">
+                <strong>Agent 基础知识学习笔记</strong>
+                <small>LLM 基础 · LangChain · RAG &amp; Milvus · LangGraph · MCP · 实战项目</small>
+              </span>
+              <span class="note-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="note-card" href="https://github.com/renmengjie99-cell/pytorch-deep-learning-notes" target="_blank" rel="noopener">
+              <span class="note-icon note-icon-alt">P</span>
+              <span class="note-body">
+                <strong>PyTorch 与深度学习学习笔记</strong>
+                <small>Tensor · Dataset · transforms · CNN · 迁移学习 · 图像分类实战</small>
+              </span>
+              <span class="note-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education" class="section reveal">
+        <div class="section-head">
+          <h2>Education</h2><span class="cn">教育背景</span>
+        </div>
+        <div class="timeline">
+          <article class="edu-item">
+            <div class="edu-top">
+              <div>
+                <h3 class="edu-school">西安交通大学 <span>· 应用数学</span></h3>
+                <p class="edu-major">硕士研究生 · 研究方向：AI Agent 与 WAM</p>
+              </div>
+              <span class="edu-date">2026.09 – 至今</span>
+            </div>
+            <p class="edu-desc">
+              研读流匹配与 Agent 的代表性文献，掌握前向加噪、反向去噪与概率流 ODE 等基本原理；
+              具备 Python、PyTorch 工程基础，已学习强化学习以及 Agent、WAM 基础知识。
+            </p>
+          </article>
+          <article class="edu-item">
+            <div class="edu-top">
+              <div>
+                <h3 class="edu-school">西北农林科技大学 <span>· 信息与计算科学</span></h3>
+                <p class="edu-major">理学学士 · 信息与计算科学</p>
+              </div>
+              <span class="edu-date">2022.09 – 2026.06</span>
+            </div>
+            <div class="edu-metrics">
+              <span class="metric-pill">综合排名 2/63</span>
+              <span class="metric-pill">GPA 3.65 / 4.00</span>
+            </div>
+            <div class="course-row">
+              <span class="course-chip"><em>偏微分方程</em><b>96</b></span>
+              <span class="course-chip"><em>概率论</em><b>95</b></span>
+              <span class="course-chip"><em>数值代数</em><b>95</b></span>
+              <span class="course-chip"><em>信息论与信息安全</em><b>92</b></span>
+              <span class="course-chip"><em>Python 实验</em><b>94</b></span>
+              <span class="course-chip"><em>C 语言</em><b>83</b></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- AWARDS -->
+      <section id="awards" class="section reveal">
+        <div class="section-head">
+          <h2>Awards</h2><span class="cn">荣誉奖项</span>
+        </div>
+        <div class="awards-grid">
+          <div class="award-item">
+            <span class="award-year">2024.09</span>
+            <div class="award-body">
+              <h4>全国大学生数学建模竞赛 · 国家二等奖</h4>
+              <p>高教社杯 · 农作物种植策略优化模型</p>
+            </div>
+          </div>
+          <div class="award-item">
+            <span class="award-year">2024</span>
+            <div class="award-body">
+              <h4>美国大学生数学建模比赛 · H 奖</h4>
+              <p>Mathematical Contest in Modeling</p>
+            </div>
+          </div>
+          <div class="award-item">
+            <span class="award-year">2024</span>
+            <div class="award-body">
+              <h4>全国大学生统计建模大赛 · 陕西赛区二等奖</h4>
+              <p>第十届全国大学生统计建模大赛</p>
+            </div>
+          </div>
+          <div class="award-item">
+            <span class="award-year">2022–2024</span>
+            <div class="award-body">
+              <h4>全国大学生数学竞赛 · 省级一等奖（连续三届）</h4>
+              <p>第十四 ~ 十六届；陕西省第十三次高等数学竞赛省级一等奖</p>
+            </div>
+          </div>
+          <div class="award-item">
+            <span class="award-year">2023–2024</span>
+            <div class="award-body">
+              <h4>国家奖学金 · 专业一等奖学金</h4>
+              <p>西北农林科技大学优秀大学生荣誉称号</p>
+            </div>
+          </div>
+          <div class="award-item">
+            <span class="award-year">2022–2023</span>
+            <div class="award-body">
+              <h4>国家励志奖学金 · 专业一等奖学金 ×2</h4>
+              <p>西北农林科技大学优秀大学生荣誉称号</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS & EXPERIENCE -->
+      <section id="experience" class="section reveal">
+        <div class="section-head">
+          <h2>Experience &amp; Skills</h2><span class="cn">技能与实践</span>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-head"><span class="skill-ico">✦</span><h3>研究与 Agent</h3></div>
+            <p>AI Agent · WAM · 流匹配 / 扩散模型 · 强化学习基础 · LLM 工具调用 · 多模态与 Prompt</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-head"><span class="skill-ico">⌘</span><h3>编程与数据</h3></div>
+            <p>Python · PyTorch · Stata · SPSS · C / Matlab 基础 · Git / GitHub · LaTeX 排版与数据可视化</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-head"><span class="skill-ico">◎</span><h3>语言与表达</h3></div>
+            <p>英语文献阅读与写作（CET-4 470 / CET-6 478）· 普通话二级甲等 · 论文排版与图表制作</p>
+          </article>
+        </div>
+
+        <div class="exp-box">
+          <div class="exp-item">
+            <span class="exp-date">2023 – 2024</span>
+            <div>
+              <h4>理学院少数民族预科 2302 班 · 班主任助理</h4>
+              <p>通过“校园导览”“民族文化节”等活动帮助新生融入校园，组织主题班会并撰写公众号推送。</p>
+            </div>
+          </div>
+          <div class="exp-item">
+            <span class="exp-date">2022 – 2023</span>
+            <div>
+              <h4>理学院辅导员助理</h4>
+              <p>协助班级事务管理、学生活动组织与日常事务，包括信息统计、活动组织与材料整理。</p>
+            </div>
+          </div>
+          <div class="exp-item">
+            <span class="exp-date">2021 – 2023</span>
+            <div>
+              <h4>西北农林科技大学校团委宣传部 · 实习记者</h4>
+              <p>参与校园新闻采编、宣传报道与活动记录。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section reveal">
+        <div class="section-head">
+          <h2>Contact</h2><span class="cn">联系我</span>
+        </div>
+        <div class="contact-card">
+          <span class="contact-orb orb-1" aria-hidden="true"></span>
+          <span class="contact-orb orb-2" aria-hidden="true"></span>
+          <div class="contact-copy">
+            <h3>一起聊聊 AI Agent / WAM 吧 ✨</h3>
+            <p>欢迎科研合作、实习交流与项目讨论；也欢迎对 LangChain、多智能体系统或具身智能感兴趣的朋友联系我。</p>
+            <div class="contact-actions">
+              <a class="btn btn-light" href="mailto:15991359402@163.com">发送邮件</a>
+              <a class="btn btn-ghost" href="https://github.com/renmengjie99-cell" target="_blank" rel="noopener">访问 GitHub</a>
+              <button class="btn btn-ghost" id="copyEmailBtn" type="button" data-email="15991359402@163.com">复制邮箱</button>
+            </div>
+          </div>
+          <div class="contact-meta">
+            <span>📍 陕西 · 西安 / 咸阳</span>
+            <span>✉️ 15991359402@163.com</span>
+            <span>🐙 github.com/renmengjie99-cell</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <span>© 2026 任梦洁 Mengjie Ren · Personal Homepage</span>
+        <span>AI Agent · WAM · Applied Mathematics</span>
+      </footer>
+    </div>
+  </main>
+
+  <button class="back-to-top" id="backToTop" aria-label="回到顶部" title="回到顶部">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
