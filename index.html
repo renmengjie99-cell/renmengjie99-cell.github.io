@@ -117,8 +117,10 @@
       <section id="news" class="section reveal">
         <div class="section-head">
           <h2>News</h2><span class="cn">最新动态</span>
+          <span class="news-tip" aria-hidden="true">上下滑动查看全部 ↕</span>
         </div>
-        <div class="news-box">
+        <div class="news-wrap" id="newsWrap">
+          <div class="news-box" id="newsBox" tabindex="0" role="region" aria-label="最新动态，可上下滑动查看全部">
           <div class="news-item">
             <span class="news-date">2026.12</span>
             <p class="news-text">开源 <strong>LangChain 财富多智能体系统</strong>、<strong>芯片验证 Copilot</strong>、<strong>AI 私厨</strong> 等 Agent 项目，并整理发布 Agent 与 PyTorch 学习笔记。</p>
@@ -147,6 +149,8 @@
             <span class="news-date">2024.09</span>
             <p class="news-text">获 <strong>全国大学生数学建模竞赛国家二等奖</strong>（农作物种植策略优化模型）。</p>
           </div>
+          </div>
+          <span class="news-fade" aria-hidden="true"></span>
         </div>
       </section>
 

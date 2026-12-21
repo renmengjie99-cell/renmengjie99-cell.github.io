@@ -141,6 +141,19 @@
     });
   });
 
+  /* ---------- scrollable news box ---------- */
+  const newsWrap = $("#newsWrap");
+  const newsBox = $("#newsBox");
+  if (newsWrap && newsBox) {
+    const updateNewsFade = function () {
+      const atEnd = newsBox.scrollTop + newsBox.clientHeight >= newsBox.scrollHeight - 4;
+      newsWrap.classList.toggle("at-end", atEnd);
+    };
+    newsBox.addEventListener("scroll", updateNewsFade, { passive: true });
+    window.addEventListener("resize", updateNewsFade);
+    updateNewsFade();
+  }
+
   /* ---------- copy email + toast ---------- */
   let toastTimer = null;
 
