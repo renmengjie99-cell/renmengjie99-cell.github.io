@@ -47,7 +47,7 @@
     if (!navLinks || !navToggle) return;
     navLinks.classList.remove("open");
     navToggle.setAttribute("aria-expanded", "false");
-    navToggle.setAttribute("aria-label", "打开菜单");
+    navToggle.setAttribute("aria-label", "Open menu");
   }
 
   if (navToggle && navLinks) {
@@ -55,7 +55,7 @@
       const open = !navLinks.classList.contains("open");
       navLinks.classList.toggle("open", open);
       navToggle.setAttribute("aria-expanded", String(open));
-      navToggle.setAttribute("aria-label", open ? "关闭菜单" : "打开菜单");
+      navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     });
 
     $$("a", navLinks).forEach(function (a) {
@@ -191,7 +191,7 @@
   if (copyBtn) {
     copyBtn.addEventListener("click", function () {
       const email = copyBtn.dataset.email || "15991359402@163.com";
-      const done = function () { showToast("邮箱已复制：" + email); };
+      const done = function () { showToast("Email copied: " + email); };
       const fallback = function () {
         try {
           const ta = document.createElement("textarea");
@@ -204,9 +204,9 @@
           const ok = document.execCommand("copy");
           document.body.removeChild(ta);
           if (ok) done();
-          else showToast("请手动复制邮箱：" + email);
+          else showToast("Please copy the email manually: " + email);
         } catch (err) {
-          showToast("请手动复制邮箱：" + email);
+          showToast("Please copy the email manually: " + email);
         }
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {

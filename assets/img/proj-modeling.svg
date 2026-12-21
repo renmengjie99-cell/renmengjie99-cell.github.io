@@ -157,7 +157,7 @@
   <!-- profit chart card -->
   <rect x="374" y="230" width="160" height="142" rx="10" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
   <text x="384" y="249" font-family="'Comic Sans MS', 'Chalkboard SE', 'Trebuchet MS', sans-serif" font-size="10" font-style="italic" fill="#222222">7-year total profit</text>
-  <text x="524" y="249" text-anchor="end" font-family="'Comic Sans MS', 'Chalkboard SE', 'Trebuchet MS', sans-serif" font-size="8.6" font-style="italic" fill="#555555">万元</text>
+  <text x="524" y="249" text-anchor="end" font-family="'Comic Sans MS', 'Chalkboard SE', 'Trebuchet MS', sans-serif" font-size="8.6" font-style="italic" fill="#555555">10k RMB</text>
   <line x1="384" y1="346" x2="524" y2="346" stroke="#222222" stroke-width="1.2"/>
 
   <!-- bars: base 3872 (68), robust 3052 (54), optimized 3420 (60) -->

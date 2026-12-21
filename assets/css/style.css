@@ -1,5 +1,5 @@
 /* ==========================================================================
-   任梦洁 · Personal Homepage — 紫色主题 / 参考 Long Ling 学术主页的清爽双栏风格
+   Mengjie Ren · Personal Homepage — Periwinkle theme / clean two-column academic style
    ========================================================================== */
 
 :root {
@@ -235,28 +235,8 @@ button { font-family: inherit; }
 .avatar-stage {
   position: relative;
   width: 246px;
-  height: 314px;
+  height: 300px;
   margin: 0 auto 20px;
-}
-
-.blob {
-  position: absolute;
-  inset: 8px 2px 6px 4px;
-  border-radius: 48% 52% 44% 56% / 44% 42% 58% 56%;
-  background: linear-gradient(145deg, #ebe6ff 0%, #e3dcff 48%, #d0bfff 100%);
-  animation: blobFloat 9s ease-in-out infinite;
-}
-
-.blob-b {
-  inset: 22px 14px 0 16px;
-  border-radius: 42% 58% 50% 50% / 50% 46% 54% 50%;
-  background: linear-gradient(160deg, rgba(178, 159, 251, 0.30), rgba(208, 191, 255, 0.25));
-  animation-delay: -4.5s;
-}
-
-@keyframes blobFloat {
-  0%, 100% { transform: translateY(0) rotate(0deg); }
-  50% { transform: translateY(-7px) rotate(3deg); }
 }
 
 .avatar-frame {
@@ -1736,7 +1716,7 @@ button { font-family: inherit; }
     grid-template-columns: 280px minmax(0, 1fr);
     gap: 42px;
   }
-  .avatar-stage { width: 220px; height: 284px; }
+  .avatar-stage { width: 220px; height: 268px; }
   .avatar-frame { width: 186px; height: 244px; }
   .project-card { grid-template-columns: 200px minmax(0, 1fr); gap: 17px; }
   .pub-item { grid-template-columns: 204px minmax(0, 1fr); gap: 20px; }
