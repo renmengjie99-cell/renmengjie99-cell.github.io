@@ -8,7 +8,7 @@
 
 - 个人简介与动态（News）
 - 科研成果（Publications）：Axioms (MDPI) 2024 论文《Stability of the Borell–Brascamp–Lieb Inequality for Multiple Power Concave Functions》
-- 项目作品（Projects）：RSI Support Harness 客服 Agent、财富多智能体系统、芯片验证 Copilot、AI 私厨、数学建模、花卉图像分类
+- 项目作品（Projects）：RSI Support Harness 客服 Agent、Being-H0.5 Dexterous Manipulation (DexJoCo)、财富多智能体系统、芯片验证 Copilot、AI 私厨、数学建模、花卉图像分类
 - 科研经历（Research Experience）
 - 教育背景、获奖荣誉、实践经历与技能
 - 联系方式
