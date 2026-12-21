@@ -145,13 +145,33 @@
   const newsWrap = $("#newsWrap");
   const newsBox = $("#newsBox");
   if (newsWrap && newsBox) {
+    const newsItems = Array.from(newsBox.querySelectorAll(".news-item"));
     const updateNewsFade = function () {
       const atEnd = newsBox.scrollTop + newsBox.clientHeight >= newsBox.scrollHeight - 4;
       newsWrap.classList.toggle("at-end", atEnd);
     };
+    const sizeNewsBox = function () {
+      if (newsItems.length >= 2) {
+        const styles = window.getComputedStyle(newsBox);
+        const extra =
+          parseFloat(styles.paddingTop || 0) +
+          parseFloat(styles.paddingBottom || 0) +
+          parseFloat(styles.borderTopWidth || 0) +
+          parseFloat(styles.borderBottomWidth || 0);
+        const twoRows =
+          newsItems[0].getBoundingClientRect().height +
+          newsItems[1].getBoundingClientRect().height;
+        newsBox.style.maxHeight = Math.ceil(twoRows + extra) + "px";
+      }
+      updateNewsFade();
+    };
     newsBox.addEventListener("scroll", updateNewsFade, { passive: true });
-    window.addEventListener("resize", updateNewsFade);
-    updateNewsFade();
+    window.addEventListener("resize", sizeNewsBox);
+    window.addEventListener("load", sizeNewsBox);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(sizeNewsBox);
+    }
+    sizeNewsBox();
   }
 
   /* ---------- copy email + toast ---------- */
