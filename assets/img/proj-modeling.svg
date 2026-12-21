@@ -81,17 +81,17 @@
     <rect x="372" y="145" width="19" height="15" rx="4" fill="#b4c7e7"/>
     <rect x="395" y="145" width="19" height="15" rx="4" fill="#f4b183"/>
     <rect x="418" y="145" width="19" height="15" rx="4" fill="#a8d08d"/>
-    <rect x="441" y="145" width="19" height="15" rx="4" fill="#c4b5fd"/>
+    <rect x="441" y="145" width="19" height="15" rx="4" fill="#d0bfff"/>
     <rect x="464" y="145" width="19" height="15" rx="4" fill="#f2d675"/>
     <rect x="487" y="145" width="19" height="15" rx="4" fill="#b4c7e7"/>
     <rect x="510" y="145" width="19" height="15" rx="4" fill="#f4b183"/>
     <rect x="533" y="145" width="19" height="15" rx="4" fill="#a8d08d"/>
-    <rect x="556" y="145" width="19" height="15" rx="4" fill="#c4b5fd"/>
+    <rect x="556" y="145" width="19" height="15" rx="4" fill="#d0bfff"/>
     <rect x="579" y="145" width="19" height="15" rx="4" fill="#f2d675"/>
     <rect x="602" y="145" width="19" height="15" rx="4" fill="#b4c7e7"/>
     <rect x="625" y="145" width="19" height="15" rx="4" fill="#f4b183"/>
     <rect x="648" y="145" width="19" height="15" rx="4" fill="#a8d08d"/>
-    <rect x="671" y="145" width="19" height="15" rx="4" fill="#c4b5fd"/>
+    <rect x="671" y="145" width="19" height="15" rx="4" fill="#d0bfff"/>
   </g>
   <text x="536" y="193" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#111111">(b) Three-Layer Optimization</text>
 
