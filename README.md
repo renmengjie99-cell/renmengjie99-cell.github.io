@@ -1,6 +1,6 @@
 # 任梦洁的个人主页 · Mengjie Ren
 
-> AI Agent & WAM · Applied Mathematics · 西安交通大学
+> AI Agent · Diffusion Models · Agentic Robotics · Applied Mathematics · 西安交通大学
 
 在线访问：**https://renmengjie99-cell.github.io/**
 
