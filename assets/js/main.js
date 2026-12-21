@@ -190,7 +190,7 @@
   const copyBtn = $("#copyEmailBtn");
   if (copyBtn) {
     copyBtn.addEventListener("click", function () {
-      const email = copyBtn.dataset.email || "15991359402@163.com";
+      const email = copyBtn.dataset.email || "renmengjie2024@163.com";
       const done = function () { showToast("Email copied: " + email); };
       const fallback = function () {
         try {
