@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f2ff"/>
+      <stop offset="55%" stop-color="#ede9fe"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="shapeA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="shapeB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="shapeC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#6d28d9" flood-opacity="0.13"/>
+    </filter>
+    <filter id="shSmall" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#6d28d9" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="450" fill="url(#bg)"/>
+  <circle cx="640" cy="64" r="150" fill="#c4b5fd" opacity="0.35"/>
+  <circle cx="84" cy="416" r="160" fill="#a5b4fc" opacity="0.26"/>
+  <circle cx="366" cy="225" r="272" fill="none" stroke="#c4b5fd" stroke-width="1.5" stroke-dasharray="4 9" opacity="0.55"/>
+
+  <!-- main card -->
+  <g filter="url(#sh)">
+    <rect x="36" y="44" width="648" height="362" rx="28" fill="#ffffff" opacity="0.9"/>
+  </g>
+
+  <!-- header -->
+  <text x="68" y="84" font-family="Inter, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#6d28d9" letter-spacing="1.5">AXIOMS (MDPI) · 2024 · CONVEX GEOMETRY</text>
+  <text x="68" y="116" font-family="Inter, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="800" fill="#241b3d">Stability of the Borell–Brascamp–Lieb Inequality</text>
+  <text x="68" y="141" font-family="Inter, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#6b5b8a">for Multiple Power Concave Functions</text>
+
+  <!-- Minkowski combination diagram -->
+  <g filter="url(#shSmall)">
+    <g transform="translate(122 236) rotate(-16)">
+      <ellipse cx="0" cy="0" rx="50" ry="38" fill="url(#shapeA)"/>
+      <ellipse cx="-14" cy="-11" rx="21" ry="13" fill="#ffffff" opacity="0.22"/>
+    </g>
+    <text x="122" y="243" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#ffffff">A</text>
+  </g>
+
+  <text x="192" y="244" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#7c3aed">+</text>
+  <text x="192" y="214" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="10.5" font-weight="600" fill="#8a7aa8">(1−λ)</text>
+
+  <g filter="url(#shSmall)">
+    <g transform="translate(258 236) rotate(14)">
+      <ellipse cx="0" cy="0" rx="44" ry="47" fill="url(#shapeB)"/>
+      <ellipse cx="-12" cy="-16" rx="16" ry="12" fill="#ffffff" opacity="0.22"/>
+    </g>
+    <text x="258" y="243" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#ffffff">B</text>
+  </g>
+
+  <text x="322" y="244" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#7c3aed">=</text>
+
+  <g filter="url(#shSmall)">
+    <g transform="translate(452 234) rotate(-5)">
+      <ellipse cx="0" cy="0" rx="88" ry="54" fill="url(#shapeC)"/>
+      <ellipse cx="0" cy="0" rx="66" ry="37" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.5"/>
+      <ellipse cx="-26" cy="-18" rx="30" ry="15" fill="#ffffff" opacity="0.16"/>
+    </g>
+    <text x="452" y="239" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">(1−λ)A + λB</text>
+  </g>
+
+  <!-- level sets motif -->
+  <g>
+    <ellipse cx="612" cy="228" rx="40" ry="48" fill="#f3e8ff" stroke="#c4b5fd" stroke-width="1.6"/>
+    <ellipse cx="612" cy="228" rx="27" ry="33" fill="#ddd6fe" stroke="#a78bfa" stroke-width="1.4"/>
+    <ellipse cx="612" cy="228" rx="14" ry="18" fill="#a78bfa"/>
+    <text x="612" y="296" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="10.5" font-weight="600" fill="#7c6b9e">{f ≥ t}</text>
+  </g>
+
+  <!-- bottom theorem pill -->
+  <rect x="68" y="330" width="584" height="48" rx="24" fill="#f5f3ff" stroke="#e6dcfa"/>
+  <circle cx="94" cy="354" r="10" fill="#7c3aed"/>
+  <path d="M89.5 354.2l3.2 3.2 6-6.2" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="114" y="359" font-family="Inter, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#5b21b6">Brunn–Minkowski stability</text>
+  <path d="M306 354h28m-7-6 7 6-7 6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="346" y="359" font-family="Inter, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#5b21b6">Borell–Brascamp–Lieb stability</text>
+  <text x="630" y="359" text-anchor="end" font-family="Inter, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#8a7aa8">13(5), 320</text>
+</svg>
